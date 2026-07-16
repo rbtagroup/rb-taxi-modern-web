@@ -17,7 +17,7 @@ GOOGLE_REVIEWS = 'https://maps.google.com/?cid=14042658279160006569'
 FACEBOOK = 'https://www.facebook.com/rbtaxihodonin/'
 INSTAGRAM = 'https://www.instagram.com/rbtaxi_hodonin/'
 SITE = 'https://taxihodonin.com'
-ASSET_VERSION = '20260716-3'
+ASSET_VERSION = '20260716-5'
 
 NAV = [
     ('Služby', 'sluzby-a-cenik'),
